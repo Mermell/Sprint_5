@@ -14,12 +14,12 @@ RE_PASSWORD = (By.XPATH, "//a[text()='Восстановить пароль']")#
 RECOVER = (By.XPATH,"//button[normalize-space()='Восстановить']") #Кнопка 'Восстановить'
 CODE_FROM_EMAIL = (By.NAME, "Введите код из письма") #Поле 'Введите код из письма'
 SAVE_BUTTON = (By.XPATH,"//button[normalize-space()='Сохранить']") #Кнопка 'Сохранить'
-BREAD = (By.XPATH, "//*[normalize-space()='Булки']") #Таб по "Булки"
-SAUCE = (By.XPATH, "//*[normalize-space()='Соусы']") #Таб по "Соусы"
-FILLING = (By.XPATH, "//*[normalize-space()='Начинки'") #Таб по "Начинки"
-BREAD_CARD = (By.XPATH, "//a[contains(@class, 'BurgerIngredient_ingredient') and contains(., 'Булкa')]") #Раздел "Булки"
-SOUCE_CARD = (By.XPATH, "//a[contains(@class, 'BurgerIngredient_ingredient') and contains(., 'Соус')]") #Раздел "Соусы"
-FILLING_CARD = (By.XPATH, "//a[contains(@class, 'BurgerIngredient_ingredient') and contains(., 'Начинкa')]") #Раздел "Начинки"  
+BREAD = (By.XPATH, "//div[contains(@class, 'tab_tab__') and contains(., 'Булки')]") #Таб по "Булки"
+SAUCE = (By.XPATH, "//div[contains(@class, 'tab_tab__') and contains(., 'Соусы')]") #Таб по "Соусы"
+FILLING = (By.XPATH, "//div[contains(@class, 'tab_tab__') and contains(., 'Начинки')]") #Таб по "Начинки"
+BREAD_CARD = (By.XPATH, "//a[.='Булка']") #Раздел "Булки"
+SAUCE_CARD = (By.XPATH, "//a[.='Соус']") #Раздел "Соусы"
+FILLING_CARD = (By.XPATH, "//a[.='Начинки']") #Раздел "Начинки"
 CONSTRUCTOR_SECTION = (By.CSS_SELECTOR, ".BurgerIngredients_ingredients") #Секция "Соберите бургер"
 LOGIN_FORM = (By.CSS_SELECTOR, ".Auth_login") #Страница входа
 PASSWORD_ERROR_MESSAGE = (By.XPATH, "//p[normalize-space()='Некорректный пароль']") #Сообщение "Некорректный пароль"
