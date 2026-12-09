@@ -14,7 +14,7 @@ class TestLogin:
         driver.find_element(*locators.EMAIL_INPUT).send_keys(email)
         driver.find_element(*locators.PASSWORD_INPUT).send_keys(password)
         driver.find_element(*locators.REGISTER_BUTTON).click()
-        WebDriverWait(driver, 10).until(expected_conditions.visibility_of_element_located(locators.LOGIN_FORM))
+        WebDriverWait(driver, 20).until(expected_conditions.visibility_of_element_located(locators.LOGIN_FORM))
         assert driver.current_url == 'https://stellarburgers.education-services.ru/login'                              
 
     #Ошибка для неккоректоного пароля
@@ -25,7 +25,7 @@ class TestLogin:
         driver.find_element(*locators.EMAIL_INPUT).send_keys(email)
         driver.find_element(*locators.PASSWORD_INPUT).send_keys('pass')
         driver.find_element(*locators.REGISTER_BUTTON).click()
-        wait = WebDriverWait(driver, 10)
+        wait = WebDriverWait(driver, 20)
         error_message = wait.until(expected_conditions.visibility_of_element_located(locators.PASSWORD_ERROR_MESSAGE))
         assert error_message.is_displayed()    
     

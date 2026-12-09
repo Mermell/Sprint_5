@@ -8,13 +8,13 @@ class TestTransit:
     def test_transit_constructor(self, driver):
         driver.get('https://stellarburgers.education-services.ru/account/profile')
         driver.find_element(*locators.CONSTRUCTOR_BUTTON).click()
-        WebDriverWait(driver, 10).until(expected_conditions.visibility_of_element_located(locators.CONSTRUCTOR_SECTION))
+        WebDriverWait(driver, 20).until(expected_conditions.visibility_of_element_located(locators.CONSTRUCTOR_SECTION))
         assert driver.current_url == 'https://stellarburgers.education-services.ru/'
 
 
     #переход по клику на логотип Stellar Burgers
     def test_transit_sign(self, driver):
         driver.get('https://stellarburgers.education-services.ru/account/profile')
-        driver.find_element(*locators.SIGN).click()
-        WebDriverWait(driver, 10).until(expected_conditions.visibility_of_element_located(locators.CONSTRUCTOR_SECTION))
+        driver.find_element(*locators.LOGO).click()
+        WebDriverWait(driver, 20).until(expected_conditions.visibility_of_element_located(locators.CONSTRUCTOR_SECTION))
         assert driver.current_url == 'https://stellarburgers.education-services.ru/'

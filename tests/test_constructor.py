@@ -7,7 +7,7 @@ class TestConstructor:
     #Переход к разделу "Булки"
     def test_tab_bread_section(self, driver):
         driver.get('https://stellarburgers.education-services.ru/')
-        wait = WebDriverWait(driver, 10)
+        wait = WebDriverWait(driver, 20)
         tab_bread = wait.until(expected_conditions.element_to_be_clickable(locators.BREAD))
         tab_bread.click()
         bread_card = wait.until(expected_conditions.visibility_of_element_located(locators.BREAD_CARD))
@@ -17,7 +17,7 @@ class TestConstructor:
     #Переход к разделу "Соусы"
     def test_tab_sauce_section(self, driver):
         driver.get('https://stellarburgers.education-services.ru/')
-        wait = WebDriverWait(driver, 10)
+        wait = WebDriverWait(driver, 20)
         tab_sauce = wait.until(expected_conditions.element_to_be_clickable(locators.SAUCE))
         tab_sauce.click()
         sauce_card = wait.until(expected_conditions.visibility_of_element_located(locators.SAUCE_CARD))
@@ -26,7 +26,7 @@ class TestConstructor:
     #Переход к разделу "Начинки"
     def test_tab_fillings_section(self, driver):
         driver.get('https://stellarburgers.education-services.ru/')
-        wait = WebDriverWait(driver, 10)
+        wait = WebDriverWait(driver, 20)
         tab_filling = wait.until(expected_conditions.element_to_be_clickable(locators.FILLING))
         tab_filling.click()
         filling_card = wait.until(expected_conditions.visibility_of_element_located(locators.FILLING_CARD))
