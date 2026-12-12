@@ -17,9 +17,9 @@ SAVE_BUTTON = (By.XPATH,"//button[normalize-space()='Сохранить']") #К�
 BREAD = (By.XPATH, "//div[contains(@class, 'tab_tab__') and contains(., 'Булки')]") #Таб по "Булки"
 SAUCE = (By.XPATH, "//div[contains(@class, 'tab_tab__') and contains(., 'Соусы')]") #Таб по "Соусы"
 FILLING = (By.XPATH, "//div[contains(@class, 'tab_tab__') and contains(., 'Начинки')]") #Таб по "Начинки"
-BREAD_CARD = (By.XPATH, "//div[contains(@class, 'menuContainer') and contains(., 'Булки')]") #Раздел "Булки"
-SAUCE_CARD = (By.XPATH, "//div[contains(@class, 'menuContainer') and contains(., 'Соусы')]") #Раздел "Соусы"
-FILLING_CARD = (By.XPATH, "//div[contains(@class, 'menuContainer') and contains(., 'Начинки')]") #Раздел "Начинки"
+BREAD_ACTIVE = (By.XPATH, "//div[contains(@class, 'type_current') and contains(., 'Булки')]") #Раздел "Булки"
+SAUCE_ACTIVE = (By.XPATH, "//div[contains(@class, 'type_current') and contains(., 'Соусы')]") #Раздел "Соусы"
+FILLING_ACTIVE = (By.XPATH, "//div[contains(@class, 'type_current') and contains(., 'Начинки')]") #Раздел "Начинки"
 CONSTRUCTOR_SECTION = (By.CLASS_NAME, 'BurgerIngredients_ingredients__1N8v2') #Секция "Соберите бургер"
 LOGIN_FORM = (By.XPATH, "//*[normalize-space()='Вход']") #Страница входа
 PASSWORD_ERROR_MESSAGE = (By.XPATH, "//p[normalize-space()='Некорректный пароль']") #Сообщение "Некорректный пароль"
